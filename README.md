@@ -58,7 +58,7 @@ flowchart LR
 ## Project Structure
 
 ```
-Telegram-chatbot-using-n8n/
+telegram-research-agent-n8n/
 ├── n8n_workflow.json      # Exported n8n workflow (8 nodes)
 ├── workflow_diagram.png   # Visual of the n8n workflow
 └── README.md
